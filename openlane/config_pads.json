@@ -1,0 +1,13 @@
+{
+  "DESIGN_NAME": "chip_top",
+  "VERILOG_FILES": [
+    "dir::src/mac.v",
+    "dir::src/chip_top.v"
+  ],
+  "EXTRA_LEFS": [
+    "dir::lef/sky130_fd_io.lef"
+  ],
+  "EXTRA_GDS_FILES": [
+    "dir::gds/sky130_fd_io.gds"
+  ]
+}

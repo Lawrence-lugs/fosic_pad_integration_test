@@ -1,0 +1,278 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200">
+<polyline points="0 0 150 -1.04423e-05 150 150 1.04423e-05 150 0 0" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
+<polyline points="2.08846e-06 30 30 -2.08846e-06" style="stroke:#F25844;stroke-width:0.75" />
+<circle cx="0" cy="0" r="5" style="fill:#000000" />
+<text text-anchor="middle" x="75" y="75" class="small">CORNER</text>
+<text text-anchor="middle" x="75" y="95" class="small">CORNER_4</text>
+<polyline points="1200 0 1200 150 1050 150 1050 6.96153e-06 1200 0" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
+<polyline points="1170 1.39231e-06 1200 30" style="stroke:#F25844;stroke-width:0.75" />
+<circle cx="1200" cy="0" r="5" style="fill:#000000" />
+<text text-anchor="middle" x="1125" y="75" class="small">CORNER</text>
+<text text-anchor="middle" x="1125" y="95" class="small">CORNER_3</text>
+<polyline points="0 1200 0 1050 150 1050 150 1200 0 1200" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
+<polyline points="30 1200 0 1170" style="stroke:#F25844;stroke-width:0.75" />
+<circle cx="0" cy="1200" r="5" style="fill:#000000" />
+<text text-anchor="middle" x="75" y="1125" class="small">CORNER</text>
+<text text-anchor="middle" x="75" y="1145" class="small">CORNER_2</text>
+<polyline points="1200 1200 1050 1200 1050 1050 1200 1050 1200 1200" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
+<polyline points="1200 1170 1170 1200" style="stroke:#F25844;stroke-width:0.75" />
+<circle cx="1200" cy="1200" r="5" style="fill:#000000" />
+<text text-anchor="middle" x="1125" y="1125" class="small">CORNER</text>
+<text text-anchor="middle" x="1125" y="1145" class="small">CORNER_1</text>
+<polyline points="175 0 175 150 150 150 150 1.16026e-06 175 0" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="170 2.32051e-07 175 5" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="259 0 259 150 175 150 175 3.89846e-06 259 0" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
+<polyline points="242.2 7.79691e-07 259 16.8" style="stroke:#F25844;stroke-width:0.75" />
+<text text-anchor="middle" x="217" y="75" class="small">IOPAD</text>
+<text text-anchor="middle" x="217" y="95" class="small">GPIO[0]</text>
+<polyline points="284 0 284 150 259 150 259 1.16026e-06 284 0" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="279 2.32051e-07 284 5" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="368 0 368 150 284 150 284 3.89846e-06 368 0" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
+<polyline points="351.2 7.79691e-07 368 16.8" style="stroke:#F25844;stroke-width:0.75" />
+<text text-anchor="middle" x="326" y="75" class="small">IOPAD</text>
+<text text-anchor="middle" x="326" y="95" class="small">GPIO[1]</text>
+<polyline points="393 0 393 150 368 150 368 1.16026e-06 393 0" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="388 2.32051e-07 393 5" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="394 0 394 150 393 150 393 4.64102e-08 394 0" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="393.8 9.28208e-09 394 0.2" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="478 0 478 150 394 150 394 3.89846e-06 478 0" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
+<polyline points="461.2 7.79691e-07 478 16.8" style="stroke:#F25844;stroke-width:0.75" />
+<text text-anchor="middle" x="436" y="75" class="small">IOPAD</text>
+<text text-anchor="middle" x="436" y="95" class="small">GPIO[2]</text>
+<polyline points="503 0 503 150 478 150 478 1.16026e-06 503 0" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="498 2.32051e-07 503 5" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="587 0 587 150 503 150 503 3.89846e-06 587 0" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
+<polyline points="570.2 7.79691e-07 587 16.8" style="stroke:#F25844;stroke-width:0.75" />
+<text text-anchor="middle" x="545" y="75" class="small">IOPAD</text>
+<text text-anchor="middle" x="545" y="95" class="small">GPIO[3]</text>
+<polyline points="612 0 612 150 587 150 587 1.16026e-06 612 0" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="607 2.32051e-07 612 5" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="696 0 696 150 612 150 612 3.89846e-06 696 0" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
+<polyline points="628.8 3.11877e-06 612 16.8" style="stroke:#F25844;stroke-width:0.75" />
+<text text-anchor="middle" x="654" y="75" class="small">IOPAD</text>
+<text text-anchor="middle" x="654" y="95" class="small">GPIO[4]</text>
+<polyline points="721 0 721 150 696 150 696 1.16026e-06 721 0" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="716 2.32051e-07 721 5" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="722 0 722 150 721 150 721 4.64102e-08 722 0" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="721.8 9.28208e-09 722 0.2" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="806 0 806 150 722 150 722 3.89846e-06 806 0" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
+<polyline points="738.8 3.11877e-06 722 16.8" style="stroke:#F25844;stroke-width:0.75" />
+<text text-anchor="middle" x="764" y="75" class="small">IOPAD</text>
+<text text-anchor="middle" x="764" y="95" class="small">GPIO[5]</text>
+<polyline points="831 0 831 150 806 150 806 1.16026e-06 831 0" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="826 2.32051e-07 831 5" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="915 0 915 150 831 150 831 3.89846e-06 915 0" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
+<polyline points="847.8 3.11877e-06 831 16.8" style="stroke:#F25844;stroke-width:0.75" />
+<text text-anchor="middle" x="873" y="75" class="small">IOPAD</text>
+<text text-anchor="middle" x="873" y="95" class="small">GPIO[6]</text>
+<polyline points="940 0 940 150 915 150 915 1.16026e-06 940 0" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="935 2.32051e-07 940 5" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="1024 0 1024 150 940 150 940 3.89846e-06 1024 0" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
+<polyline points="956.8 3.11877e-06 940 16.8" style="stroke:#F25844;stroke-width:0.75" />
+<text text-anchor="middle" x="982" y="75" class="small">IOPAD</text>
+<text text-anchor="middle" x="982" y="95" class="small">GPIO[7]</text>
+<polyline points="1049 0 1049 150 1024 150 1024 1.16026e-06 1049 0" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1044 2.32051e-07 1049 5" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="1050 0 1050 150 1049 150 1049 4.64102e-08 1050 0" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1049.8 9.28208e-09 1050 0.2" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="150 1200 150 1050 175 1050 175 1200 150 1200" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="155 1200 150 1195" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="175 1200 175 1050 259 1050 259 1200 175 1200" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
+<polyline points="191.8 1200 175 1183.2" style="stroke:#F25844;stroke-width:0.75" />
+<text text-anchor="middle" x="217" y="1125" class="small">IOPAD</text>
+<text text-anchor="middle" x="217" y="1145" class="small">CLK</text>
+<polyline points="259 1200 259 1050 284 1050 284 1200 259 1200" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="264 1200 259 1195" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="284 1200 284 1050 368 1050 368 1200 284 1200" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
+<polyline points="300.8 1200 284 1183.2" style="stroke:#F25844;stroke-width:0.75" />
+<text text-anchor="middle" x="326" y="1125" class="small">IOPAD</text>
+<text text-anchor="middle" x="326" y="1145" class="small">RESET</text>
+<polyline points="368 1200 368 1050 393 1050 393 1200 368 1200" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="373 1200 368 1195" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="393 1200 393 1050 394 1050 394 1200 393 1200" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="393.2 1200 393 1199.8" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="394 1200 394 1050 478 1050 478 1200 394 1200" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
+<polyline points="410.8 1200 394 1183.2" style="stroke:#F25844;stroke-width:0.75" />
+<text text-anchor="middle" x="436" y="1125" class="small">IOPAD</text>
+<text text-anchor="middle" x="436" y="1145" class="small">MISO</text>
+<polyline points="478 1200 478 1050 503 1050 503 1200 478 1200" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="483 1200 478 1195" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="503 1200 503 1050 587 1050 587 1200 503 1200" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
+<polyline points="519.8 1200 503 1183.2" style="stroke:#F25844;stroke-width:0.75" />
+<text text-anchor="middle" x="545" y="1125" class="small">IOPAD</text>
+<text text-anchor="middle" x="545" y="1145" class="small">MOSI</text>
+<polyline points="587 1200 587 1050 612 1050 612 1200 587 1200" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="592 1200 587 1195" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="612 1200 612 1050 696 1050 696 1200 612 1200" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
+<polyline points="628.8 1200 612 1183.2" style="stroke:#F25844;stroke-width:0.75" />
+<text text-anchor="middle" x="654" y="1125" class="small">IOPAD</text>
+<text text-anchor="middle" x="654" y="1145" class="small">SCK</text>
+<polyline points="696 1200 696 1050 721 1050 721 1200 696 1200" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="701 1200 696 1195" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="721 1200 721 1050 722 1050 722 1200 721 1200" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="721.2 1200 721 1199.8" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="722 1200 722 1050 806 1050 806 1200 722 1200" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
+<polyline points="738.8 1200 722 1183.2" style="stroke:#F25844;stroke-width:0.75" />
+<text text-anchor="middle" x="764" y="1125" class="small">IOPAD</text>
+<text text-anchor="middle" x="764" y="1145" class="small">SPI_CS_N</text>
+<polyline points="806 1200 806 1050 831 1050 831 1200 806 1200" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="811 1200 806 1195" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="831 1200 831 1050 915 1050 915 1200 831 1200" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
+<polyline points="898.2 1200 915 1183.2" style="stroke:#F25844;stroke-width:0.75" />
+<text text-anchor="middle" x="873" y="1125" class="small">IOPAD</text>
+<text text-anchor="middle" x="873" y="1145" class="small">UART_TX</text>
+<polyline points="915 1200 915 1050 940 1050 940 1200 915 1200" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="920 1200 915 1195" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="940 1200 940 1050 1024 1050 1024 1200 940 1200" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
+<polyline points="1007.2 1200 1024 1183.2" style="stroke:#F25844;stroke-width:0.75" />
+<text text-anchor="middle" x="982" y="1125" class="small">IOPAD</text>
+<text text-anchor="middle" x="982" y="1145" class="small">UART_RX</text>
+<polyline points="1024 1200 1024 1050 1049 1050 1049 1200 1024 1200" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1029 1200 1024 1195" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="1049 1200 1049 1050 1050 1050 1050 1200 1049 1200" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1049.2 1200 1049 1199.8" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="0 1000 150 1000 150 1050 3.48077e-06 1050 0 1000" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="6.96153e-07 1010 10 1000" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="0 990 150 990 150 1000 6.96153e-07 1000 0 990" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1.39231e-07 992 2 990" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="0 985 150 985 150 990 3.48077e-07 990 0 985" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="6.96153e-08 986 1 985" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="0 984 150 984 150 985 6.96153e-08 985 0 984" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1.39231e-08 984.2 0.2 984" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="0 900 150 900 150 984 5.84769e-06 984 0 900" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
+<polyline points="1.16954e-06 916.8 16.8 900" style="stroke:#F25844;stroke-width:0.75" />
+<text text-anchor="middle" x="75" y="942" class="small">IOPAD</text>
+<text text-anchor="middle" x="75" y="962" class="small">DAC_0</text>
+<polyline points="0 850 150 850 150 900 3.48077e-06 900 0 850" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="6.96153e-07 860 10 850" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="0 840 150 840 150 850 6.96153e-07 850 0 840" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1.39231e-07 842 2 840" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="0 835 150 835 150 840 3.48077e-07 840 0 835" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="6.96153e-08 836 1 835" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="0 834 150 834 150 835 6.96153e-08 835 0 834" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1.39231e-08 834.2 0.2 834" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="0 750 150 750 150 834 5.84769e-06 834 0 750" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
+<polyline points="1.16954e-06 766.8 16.8 750" style="stroke:#F25844;stroke-width:0.75" />
+<text text-anchor="middle" x="75" y="792" class="small">IOPAD</text>
+<text text-anchor="middle" x="75" y="812" class="small">DAC_1</text>
+<polyline points="0 700 150 700 150 750 3.48077e-06 750 0 700" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="6.96153e-07 710 10 700" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="0 690 150 690 150 700 6.96153e-07 700 0 690" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1.39231e-07 692 2 690" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="0 685 150 685 150 690 3.48077e-07 690 0 685" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="6.96153e-08 686 1 685" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="0 684 150 684 150 685 6.96153e-08 685 0 684" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1.39231e-08 684.2 0.2 684" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="0 600 150 600 150 684 5.84769e-06 684 0 600" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
+<polyline points="1.16954e-06 616.8 16.8 600" style="stroke:#F25844;stroke-width:0.75" />
+<text text-anchor="middle" x="75" y="642" class="small">PWRPAD</text>
+<text text-anchor="middle" x="75" y="662" class="small">VDD_2</text>
+<polyline points="0 516 150 516 150 600 5.84769e-06 600 0 516" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
+<polyline points="1.16954e-06 532.8 16.8 516" style="stroke:#F25844;stroke-width:0.75" />
+<text text-anchor="middle" x="75" y="558" class="small">PWRPAD</text>
+<text text-anchor="middle" x="75" y="578" class="small">GND_2</text>
+<polyline points="0 466 150 466 150 516 3.48077e-06 516 0 466" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="6.96153e-07 476 10 466" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="0 456 150 456 150 466 6.96153e-07 466 0 456" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1.39231e-07 458 2 456" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="0 451 150 451 150 456 3.48077e-07 456 0 451" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="6.96153e-08 452 1 451" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="0 450 150 450 150 451 6.96153e-08 451 0 450" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1.39231e-08 450.2 0.2 450" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="0 366 150 366 150 450 5.84769e-06 450 0 366" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
+<polyline points="4.67815e-06 433.2 16.8 450" style="stroke:#F25844;stroke-width:0.75" />
+<text text-anchor="middle" x="75" y="408" class="small">IOPAD</text>
+<text text-anchor="middle" x="75" y="428" class="small">DAC_2</text>
+<polyline points="0 316 150 316 150 366 3.48077e-06 366 0 316" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="6.96153e-07 326 10 316" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="0 306 150 306 150 316 6.96153e-07 316 0 306" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1.39231e-07 308 2 306" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="0 301 150 301 150 306 3.48077e-07 306 0 301" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="6.96153e-08 302 1 301" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="0 300 150 300 150 301 6.96153e-08 301 0 300" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1.39231e-08 300.2 0.2 300" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="0 216 150 216 150 300 5.84769e-06 300 0 216" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
+<polyline points="4.67815e-06 283.2 16.8 300" style="stroke:#F25844;stroke-width:0.75" />
+<text text-anchor="middle" x="75" y="258" class="small">IOPAD</text>
+<text text-anchor="middle" x="75" y="278" class="small">DAC_3</text>
+<polyline points="0 166 150 166 150 216 3.48077e-06 216 0 166" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="6.96153e-07 176 10 166" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="0 156 150 156 150 166 6.96153e-07 166 0 156" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1.39231e-07 158 2 156" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="0 151 150 151 150 156 3.48077e-07 156 0 151" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="6.96153e-08 152 1 151" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="0 150 150 150 150 151 6.96153e-08 151 0 150" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1.39231e-08 150.2 0.2 150" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="1200 1050 1050 1050 1050 1000 1200 1000 1200 1050" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1200 1040 1190 1050" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="1200 1000 1050 1000 1050 990 1200 990 1200 1000" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1200 998 1198 1000" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="1200 990 1050 990 1050 985 1200 985 1200 990" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1200 989 1199 990" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="1200 985 1050 985 1050 984 1200 984 1200 985" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1200 984.8 1199.8 985" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="1200 984 1050 984 1050 900 1200 900 1200 984" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
+<polyline points="1200 967.2 1183.2 984" style="stroke:#F25844;stroke-width:0.75" />
+<text text-anchor="middle" x="1125" y="942" class="small">IOPAD</text>
+<text text-anchor="middle" x="1125" y="962" class="small">PWM_1</text>
+<polyline points="1200 900 1050 900 1050 850 1200 850 1200 900" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1200 890 1190 900" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="1200 850 1050 850 1050 840 1200 840 1200 850" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1200 848 1198 850" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="1200 840 1050 840 1050 835 1200 835 1200 840" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1200 839 1199 840" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="1200 835 1050 835 1050 834 1200 834 1200 835" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1200 834.8 1199.8 835" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="1200 834 1050 834 1050 750 1200 750 1200 834" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
+<polyline points="1200 817.2 1183.2 834" style="stroke:#F25844;stroke-width:0.75" />
+<text text-anchor="middle" x="1125" y="792" class="small">IOPAD</text>
+<text text-anchor="middle" x="1125" y="812" class="small">PWM_2</text>
+<polyline points="1200 750 1050 750 1050 700 1200 700 1200 750" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1200 740 1190 750" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="1200 700 1050 700 1050 690 1200 690 1200 700" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1200 698 1198 700" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="1200 690 1050 690 1050 685 1200 685 1200 690" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1200 689 1199 690" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="1200 685 1050 685 1050 684 1200 684 1200 685" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1200 684.8 1199.8 685" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="1200 684 1050 684 1050 600 1200 600 1200 684" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
+<polyline points="1200 667.2 1183.2 684" style="stroke:#F25844;stroke-width:0.75" />
+<text text-anchor="middle" x="1125" y="642" class="small">PWRPAD</text>
+<text text-anchor="middle" x="1125" y="662" class="small">VDD_1</text>
+<polyline points="1200 600 1050 600 1050 516 1200 516 1200 600" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
+<polyline points="1200 583.2 1183.2 600" style="stroke:#F25844;stroke-width:0.75" />
+<text text-anchor="middle" x="1125" y="558" class="small">PWRPAD</text>
+<text text-anchor="middle" x="1125" y="578" class="small">GND_1</text>
+<polyline points="1200 516 1050 516 1050 466 1200 466 1200 516" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1200 506 1190 516" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="1200 466 1050 466 1050 456 1200 456 1200 466" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1200 464 1198 466" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="1200 456 1050 456 1050 451 1200 451 1200 456" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1200 455 1199 456" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="1200 451 1050 451 1050 450 1200 450 1200 451" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1200 450.8 1199.8 451" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="1200 450 1050 450 1050 366 1200 366 1200 450" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
+<polyline points="1200 382.8 1183.2 366" style="stroke:#F25844;stroke-width:0.75" />
+<text text-anchor="middle" x="1125" y="408" class="small">IOPAD</text>
+<text text-anchor="middle" x="1125" y="428" class="small">PWM_3</text>
+<polyline points="1200 366 1050 366 1050 316 1200 316 1200 366" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1200 356 1190 366" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="1200 316 1050 316 1050 306 1200 306 1200 316" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1200 314 1198 316" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="1200 306 1050 306 1050 301 1200 301 1200 306" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1200 305 1199 306" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="1200 301 1050 301 1050 300 1200 300 1200 301" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1200 300.8 1199.8 301" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="1200 300 1050 300 1050 216 1200 216 1200 300" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
+<polyline points="1200 232.8 1183.2 216" style="stroke:#F25844;stroke-width:0.75" />
+<text text-anchor="middle" x="1125" y="258" class="small">IOPAD</text>
+<text text-anchor="middle" x="1125" y="278" class="small">PWM_4</text>
+<polyline points="1200 216 1050 216 1050 166 1200 166 1200 216" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1200 206 1190 216" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="1200 166 1050 166 1050 156 1200 156 1200 166" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1200 164 1198 166" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="1200 156 1050 156 1050 151 1200 151 1200 156" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1200 155 1199 156" style="stroke:#F25844;stroke-width:0.75" />
+<polyline points="1200 151 1050 151 1050 150 1200 150 1200 151" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
+<polyline points="1200 150.8 1199.8 151" style="stroke:#F25844;stroke-width:0.75" />
+</svg>

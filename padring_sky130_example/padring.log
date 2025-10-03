@@ -1,0 +1,321 @@
+[INFO] PADRING version 0.02c - compiled on Sep 30 2025
+[INFO] Symbiotic EDA GmbH
+
+[INFO] Reading LEF /foss/pdks/sky130A/libs.ref/sky130_fd_io/lef/sky130_ef_io.lef
+[VERB] Added LEF cell sky130_ef_io__analog_esd_pad
+[VERB] Added LEF cell sky130_ef_io__analog_noesd_pad
+[VERB] Added LEF cell sky130_ef_io__analog_pad
+[VERB] Added LEF cell sky130_ef_io__bare_pad
+[VERB] Added LEF cell sky130_ef_io__com_bus_slice_1um
+[VERB] Added LEF cell sky130_ef_io__com_bus_slice_5um
+[VERB] Added LEF cell sky130_ef_io__com_bus_slice_10um
+[VERB] Added LEF cell sky130_ef_io__com_bus_slice_20um
+[VERB] Added LEF cell sky130_ef_io__connect_vcchib_vccd_and_vswitch_vddio_slice_20um
+[VERB] Added LEF cell sky130_ef_io__corner_pad
+[VERB] Added LEF cell sky130_ef_io__disconnect_vccd_slice_5um
+[VERB] Added LEF cell sky130_ef_io__disconnect_vdda_slice_5um
+[VERB] Added LEF cell sky130_ef_io__gpiov2_pad
+[VERB] Added LEF cell sky130_ef_io__gpiov2_pad_wrapped
+[VERB] Added LEF cell sky130_ef_io__top_power_hvc
+[VERB] Added LEF cell sky130_ef_io__vccd_hvc_pad
+[VERB] Added LEF cell sky130_ef_io__vccd_lvc_clamped2_pad
+[VERB] Added LEF cell sky130_ef_io__vccd_lvc_clamped3_pad
+[VERB] Added LEF cell sky130_ef_io__vccd_lvc_clamped_pad
+[VERB] Added LEF cell sky130_ef_io__vccd_lvc_pad
+[VERB] Added LEF cell sky130_ef_io__vdda_hvc_clamped_pad
+[VERB] Added LEF cell sky130_ef_io__vdda_hvc_pad
+[VERB] Added LEF cell sky130_ef_io__vdda_lvc_pad
+[VERB] Added LEF cell sky130_ef_io__vddio_hvc_clamped_pad
+[VERB] Added LEF cell sky130_ef_io__vddio_hvc_pad
+[VERB] Added LEF cell sky130_ef_io__vddio_lvc_pad
+[VERB] Added LEF cell sky130_ef_io__vssa_hvc_clamped_pad
+[VERB] Added LEF cell sky130_ef_io__vssa_hvc_pad
+[VERB] Added LEF cell sky130_ef_io__vssa_lvc_pad
+[VERB] Added LEF cell sky130_ef_io__vssd_hvc_pad
+[VERB] Added LEF cell sky130_ef_io__vssd_lvc_clamped2_pad
+[VERB] Added LEF cell sky130_ef_io__vssd_lvc_clamped3_pad
+[VERB] Added LEF cell sky130_ef_io__vssd_lvc_clamped_pad
+[VERB] Added LEF cell sky130_ef_io__vssd_lvc_pad
+[VERB] Added LEF cell sky130_ef_io__vssio_hvc_clamped_pad
+[VERB] Added LEF cell sky130_ef_io__vssio_hvc_pad
+[VERB] Added LEF cell sky130_ef_io__vssio_lvc_pad
+[VERB] Added LEF cell sky130_fd_io__signal_5_sym_hv_local_5term
+[INFO] 38 cells read
+[INFO] Found 4 filler cells
+[INFO] Die area        : 2000.000000 x 2000.000000 microns
+[INFO] Grid            : 0.500000 microns
+[INFO] Padring cells   : 38
+[INFO] Smallest filler : 1.000000 microns
+[INFO] Writing padring to SVG file: padring.svg
+[INFO] Writing padring to DEF file: padring.def
+[INFO] Writing padring to GDS2 file: padring.gds
+[VERB] GDS2Writer created
+[WARN] DEF database units not set! does your imported LEF file specify it?
+[WARN]   Assuming the value is 100.0
+[VERB] GDS2Writer destroyed
+[INFO] 
+Name:    sky130_ef_io__vssio_lvc_pad
+Foreign  sky130_ef_io__vssio_lvc_pad
+Width    75
+Height   197.965
+Type     REGULAR
+Symmetry 
+[INFO] 
+Name:    sky130_ef_io__vssio_hvc_pad
+Foreign  sky130_ef_io__vssio_hvc_pad
+Width    75
+Height   197.965
+Type     REGULAR
+Symmetry 
+[INFO] 
+Name:    sky130_ef_io__vssio_hvc_clamped_pad
+Foreign  sky130_ef_io__vssio_hvc_clamped_pad
+Width    75
+Height   197.965
+Type     REGULAR
+Symmetry 
+[INFO] 
+Name:    sky130_ef_io__vssd_lvc_clamped_pad
+Foreign  sky130_ef_io__vssd_lvc_clamped_pad
+Width    75
+Height   197.965
+Type     REGULAR
+Symmetry 
+[INFO] 
+Name:    sky130_ef_io__vssd_lvc_clamped3_pad
+Foreign  sky130_ef_io__vssd_lvc_clamped3_pad
+Width    75
+Height   197.965
+Type     REGULAR
+Symmetry 
+[INFO] 
+Name:    sky130_ef_io__vssd_lvc_clamped2_pad
+Foreign  sky130_ef_io__vssd_lvc_clamped2_pad
+Width    75
+Height   197.965
+Type     REGULAR
+Symmetry 
+[INFO] 
+Name:    sky130_ef_io__vssd_hvc_pad
+Foreign  sky130_ef_io__vssd_hvc_pad
+Width    75
+Height   197.965
+Type     REGULAR
+Symmetry 
+[INFO] 
+Name:    sky130_fd_io__signal_5_sym_hv_local_5term
+Foreign  
+Width    7.955
+Height   12.12
+Type     REGULAR
+Symmetry 
+[INFO] 
+Name:    sky130_ef_io__disconnect_vdda_slice_5um
+Foreign  sky130_ef_io__disconnect_vdda_slice_5um
+Width    5
+Height   197.965
+Type     REGULAR
+Symmetry 
+[INFO] 
+Name:    sky130_ef_io__disconnect_vccd_slice_5um
+Foreign  sky130_ef_io__disconnect_vccd_slice_5um
+Width    5
+Height   197.965
+Type     REGULAR
+Symmetry 
+[INFO] 
+Name:    sky130_ef_io__com_bus_slice_20um
+Foreign  sky130_ef_io__com_bus_slice_20um
+Width    20
+Height   197.965
+Type     FILLER
+Symmetry 
+[INFO] 
+Name:    sky130_ef_io__analog_noesd_pad
+Foreign  sky130_ef_io__analog_noesd_pad
+Width    75
+Height   200
+Type     REGULAR
+Symmetry 
+[INFO] 
+Name:    sky130_ef_io__com_bus_slice_5um
+Foreign  sky130_ef_io__com_bus_slice_5um
+Width    5
+Height   197.965
+Type     FILLER
+Symmetry 
+[INFO] 
+Name:    sky130_ef_io__connect_vcchib_vccd_and_vswitch_vddio_slice_20um
+Foreign  sky130_ef_io__connect_vcchib_vccd_and_vswitch_vddio_slice_20um
+Width    20
+Height   197.965
+Type     REGULAR
+Symmetry 
+[INFO] 
+Name:    sky130_ef_io__vdda_hvc_pad
+Foreign  sky130_ef_io__vdda_hvc_pad
+Width    75
+Height   197.965
+Type     REGULAR
+Symmetry 
+[INFO] 
+Name:    sky130_ef_io__com_bus_slice_1um
+Foreign  sky130_ef_io__com_bus_slice_1um
+Width    1
+Height   197.965
+Type     FILLER
+Symmetry 
+[INFO] 
+Name:    sky130_ef_io__analog_esd_pad
+Foreign  sky130_ef_io__analog_esd_pad
+Width    75
+Height   200
+Type     REGULAR
+Symmetry 
+[INFO] 
+Name:    sky130_ef_io__vssd_lvc_pad
+Foreign  sky130_ef_io__vssd_lvc_pad
+Width    75
+Height   197.965
+Type     REGULAR
+Symmetry 
+[INFO] 
+Name:    sky130_ef_io__corner_pad
+Foreign  sky130_ef_io__corner_pad
+Width    200
+Height   204
+Type     REGULAR
+Symmetry 
+[INFO] 
+Name:    sky130_ef_io__top_power_hvc
+Foreign  sky130_ef_io__top_power_hvc
+Width    169
+Height   197.965
+Type     REGULAR
+Symmetry 
+[INFO] 
+Name:    sky130_ef_io__bare_pad
+Foreign  sky130_ef_io__bare_pad
+Width    65.4
+Height   75.4
+Type     REGULAR
+Symmetry 
+[INFO] 
+Name:    sky130_ef_io__vssa_hvc_pad
+Foreign  sky130_ef_io__vssa_hvc_pad
+Width    75
+Height   197.965
+Type     REGULAR
+Symmetry 
+[INFO] 
+Name:    sky130_ef_io__analog_pad
+Foreign  sky130_ef_io__analog_pad
+Width    75
+Height   200
+Type     REGULAR
+Symmetry 
+[INFO] 
+Name:    sky130_ef_io__gpiov2_pad_wrapped
+Foreign  sky130_ef_io__gpiov2_pad_wrapped
+Width    80
+Height   210.965
+Type     REGULAR
+Symmetry 
+[INFO] 
+Name:    sky130_ef_io__vccd_hvc_pad
+Foreign  sky130_ef_io__vccd_hvc_pad
+Width    75
+Height   197.965
+Type     REGULAR
+Symmetry 
+[INFO] 
+Name:    sky130_ef_io__vccd_lvc_clamped2_pad
+Foreign  sky130_ef_io__vccd_lvc_clamped2_pad
+Width    75
+Height   197.965
+Type     REGULAR
+Symmetry 
+[INFO] 
+Name:    sky130_ef_io__vddio_hvc_pad
+Foreign  sky130_ef_io__vddio_hvc_pad
+Width    75
+Height   197.965
+Type     REGULAR
+Symmetry 
+[INFO] 
+Name:    sky130_ef_io__vddio_lvc_pad
+Foreign  sky130_ef_io__vddio_lvc_pad
+Width    75
+Height   197.965
+Type     REGULAR
+Symmetry 
+[INFO] 
+Name:    sky130_ef_io__com_bus_slice_10um
+Foreign  sky130_ef_io__com_bus_slice_10um
+Width    10
+Height   197.965
+Type     FILLER
+Symmetry 
+[INFO] 
+Name:    sky130_ef_io__vccd_lvc_clamped3_pad
+Foreign  sky130_ef_io__vccd_lvc_clamped3_pad
+Width    75
+Height   197.965
+Type     REGULAR
+Symmetry 
+[INFO] 
+Name:    sky130_ef_io__vdda_hvc_clamped_pad
+Foreign  sky130_ef_io__vdda_hvc_clamped_pad
+Width    75
+Height   197.965
+Type     REGULAR
+Symmetry 
+[INFO] 
+Name:    sky130_ef_io__vccd_lvc_clamped_pad
+Foreign  sky130_ef_io__vccd_lvc_clamped_pad
+Width    75
+Height   197.965
+Type     REGULAR
+Symmetry 
+[INFO] 
+Name:    sky130_ef_io__vccd_lvc_pad
+Foreign  sky130_ef_io__vccd_lvc_pad
+Width    75
+Height   197.965
+Type     REGULAR
+Symmetry 
+[INFO] 
+Name:    sky130_ef_io__gpiov2_pad
+Foreign  sky130_ef_io__gpiov2_pad
+Width    80
+Height   197.965
+Type     REGULAR
+Symmetry 
+[INFO] 
+Name:    sky130_ef_io__vdda_lvc_pad
+Foreign  sky130_ef_io__vdda_lvc_pad
+Width    75
+Height   197.965
+Type     REGULAR
+Symmetry 
+[INFO] 
+Name:    sky130_ef_io__vddio_hvc_clamped_pad
+Foreign  sky130_ef_io__vddio_hvc_clamped_pad
+Width    75
+Height   197.965
+Type     REGULAR
+Symmetry 
+[INFO] 
+Name:    sky130_ef_io__vssa_lvc_pad
+Foreign  sky130_ef_io__vssa_lvc_pad
+Width    75
+Height   197.965
+Type     REGULAR
+Symmetry 
+[INFO] 
+Name:    sky130_ef_io__vssa_hvc_clamped_pad
+Foreign  sky130_ef_io__vssa_hvc_clamped_pad
+Width    75
+Height   197.965
+Type     REGULAR
+Symmetry 
